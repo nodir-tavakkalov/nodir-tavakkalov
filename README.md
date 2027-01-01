@@ -9,9 +9,9 @@ I build mobile and web apps, and I'm studying cybersecurity alongside my degree.
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [Campus Life](https://github.com/hasanovvadim69-ai/campus-life-showcase) | University app with timetable, news, chats and an admin panel. Team of two, in development | Flutter, Firebase, Supabase |
-| [Cinema Tickets](https://github.com/hasanovvadim69-ai/cinema-tickets) | Booking site with a seat map and PDF tickets, including a write-up of the security holes found and closed | Python, Django |
-| [RecipeBook](https://github.com/hasanovvadim69-ai/recipebook) | Recipe app with ingredient search and a shopping list that works offline | Flutter, SQLite |
+| [Campus Life](https://github.com/nodir-tavakkalov/campus-life-showcase) | University app with timetable, news, chats and an admin panel. Team of two, in development | Flutter, Firebase, Supabase |
+| [Cinema Tickets](https://github.com/nodir-tavakkalov/cinema-tickets) | Booking site with a seat map and PDF tickets, including a write-up of the security holes found and closed | Python, Django |
+| [RecipeBook](https://github.com/nodir-tavakkalov/recipebook) | Recipe app with ingredient search and a shopping list that works offline | Flutter, SQLite |
 
 ## Experience
 
